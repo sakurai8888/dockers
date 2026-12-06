@@ -1,0 +1,9 @@
+services:
+  rockylinux9:
+    build: .
+    image: custom-rockylinux9:latest
+    container_name: rockylinux9
+    hostname: rockylinux9
+    ports:
+      - "2222:22"
+    restart: unless-stopped
